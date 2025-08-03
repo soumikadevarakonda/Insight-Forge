@@ -23,31 +23,31 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           <SidebarContent>
             <SidebarMenu>
               <SidebarMenuItem>
-                <SidebarMenuButton href="/dashboard" isActive={pathname.startsWith('/dashboard')} tooltip={{ children: "Dashboard" }}>
+                <SidebarMenuButton href="/dashboard" isActive={pathname === '/dashboard'} tooltip={{ children: "Dashboard" }}>
                   <LayoutDashboard />
                   <span className="group-data-[collapsible=icon]:hidden">Dashboard</span>
                 </SidebarMenuButton>
               </SidebarMenuItem>
               <SidebarMenuItem>
-                <SidebarMenuButton href="#" tooltip={{ children: "Robots" }}>
+                <SidebarMenuButton href="/dashboard/robots" isActive={pathname.startsWith('/dashboard/robots')} tooltip={{ children: "Robots" }}>
                   <Bot />
                   <span className="group-data-[collapsible=icon]:hidden">Robots</span>
                 </SidebarMenuButton>
               </SidebarMenuItem>
               <SidebarMenuItem>
-                <SidebarMenuButton href="#" tooltip={{ children: "Analytics" }}>
+                <SidebarMenuButton href="/dashboard/analytics" isActive={pathname.startsWith('/dashboard/analytics')} tooltip={{ children: "Analytics" }}>
                   <LineChart />
                   <span className="group-data-[collapsible=icon]:hidden">Analytics</span>
                 </SidebarMenuButton>
               </SidebarMenuItem>
               <SidebarMenuItem>
-                <SidebarMenuButton href="#" tooltip={{ children: "Maintenance" }}>
+                <SidebarMenuButton href="/dashboard/maintenance" isActive={pathname.startsWith('/dashboard/maintenance')} tooltip={{ children: "Maintenance" }}>
                   <Wrench />
                   <span className="group-data-[collapsible=icon]:hidden">Maintenance</span>
                 </SidebarMenuButton>
               </SidebarMenuItem>
               <SidebarMenuItem>
-                <SidebarMenuButton href="#" tooltip={{ children: "Settings" }}>
+                <SidebarMenuButton href="/dashboard/settings" isActive={pathname.startsWith('/dashboard/settings')} tooltip={{ children: "Settings" }}>
                   <Settings />
                   <span className="group-data-[collapsible=icon]:hidden">Settings</span>
                 </SidebarMenuButton>
